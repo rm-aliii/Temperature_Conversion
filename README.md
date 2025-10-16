@@ -1,3 +1,3 @@
-# Temperature Convertion
+# Temperature Conversion
 
-A simple temperature convertion.
+A simple temperature conversion.
